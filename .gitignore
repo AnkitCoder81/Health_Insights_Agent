@@ -1,0 +1,45 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual Environments
+venv/
+myenv/
+env/
+
+# =========================
+# Environment Variables (IMPORTANT 🔒)
+# =========================
+.env
+
+# =========================
+# FAISS Vector Store (Auto Generated)
+# =========================
+medical_faiss_store/
+faiss_index/
+
+# =========================
+# HuggingFace Cache (Optional)
+# =========================
+.cache/
+huggingface/
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
